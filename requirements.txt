@@ -2,3 +2,4 @@ numpy
 matplotlib
 matplotlib-inline
 jupyter
+scipy
